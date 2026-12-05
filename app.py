@@ -230,6 +230,13 @@ las variaciones en la cantidad de registros deben interpretarse
 con precaución, ya que no necesariamente representan un aumento
 real de la actividad sísmica.
 
+4. **Relación entre la profundidad y la magnitud:**
+Al analizar la relación entre la profundidad de un terremoto y su
+magnitud, encontramos que "no existe una relación directa". Es decir,
+un terremoto muy profundo no es necesariamente más fuerte o más débil que
+uno superficial. Por lo tanto, "la profundidad no debe usarse como un 
+indicador para predecir la magnitud" de un sismo."
+
 ### ¿Qué se recomienda?
 
 Los resultados muestran la importancia de considerar diferentes
